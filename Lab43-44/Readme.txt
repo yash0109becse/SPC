@@ -1,0 +1,6 @@
+Lab 43-44
+
+Description:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Language: C

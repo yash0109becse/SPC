@@ -1,0 +1,6 @@
+Lab 59-60
+
+Description:
+Write a menu-driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev, etc.
+
+Language: C
